@@ -17,7 +17,7 @@ To write a PYTHON program for socket for HTTP for web page upload and download
 <BR>
 ## Program
 # client.py
-```python
+```
 
 import socket
 import webbrowser
@@ -61,7 +61,7 @@ s.close()
 
 ```
 # server.py
-```python
+```
 
 import socket
 
@@ -113,9 +113,9 @@ s.close()
 
 
 ## OUTPUT
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9d9fa6a0-b575-4929-ac1e-42dbf6b6b323" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8761bdbb-c469-4492-bb4b-5bf9681e7e4e" />
 
-<img width="1921" height="1080" alt="image" src="https://github.com/user-attachments/assets/e5e72efa-bab1-4daf-b8e1-ff1c205cb93c" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0b3e3d5a-0659-4f35-adbb-c49169c8c207" />
 
 
 ## Result
