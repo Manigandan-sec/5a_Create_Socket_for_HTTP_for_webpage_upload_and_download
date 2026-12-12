@@ -99,7 +99,7 @@ s.close()
 ```
 ## OUTPUT
 
-<img width="1479" height="400" alt="{C30B06EB-46D3-487A-80D4-CED6E6F5B5C4}" src="https://github.com/user-attachments/assets/a0615126-e918-425f-b744-1880b55b0827" />
+<img width="1921" height="1080" alt="image" src="https://github.com/user-attachments/assets/e5e72efa-bab1-4daf-b8e1-ff1c205cb93c" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0b3e3d5a-0659-4f35-adbb-c49169c8c207" />
 
 
