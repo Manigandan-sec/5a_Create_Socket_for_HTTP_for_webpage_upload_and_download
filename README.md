@@ -97,6 +97,21 @@ conn.close()
 s.close()
 
 ```
+## index.html
+```
+<html>
+<head>
+    <title>My Webpage</title>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <p>HTTP Socket Programming</p>
+</body>
+</html>
+```
+
+
+
 ## OUTPUT
 
 <img width="1921" height="1080" alt="image" src="https://github.com/user-attachments/assets/e5e72efa-bab1-4daf-b8e1-ff1c205cb93c" />
